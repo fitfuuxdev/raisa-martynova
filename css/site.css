@@ -993,3 +993,101 @@ textarea.input{min-height:86px;resize:vertical}
 .js .mood-card[data-reveal].is-in,.js .route-card[data-reveal].is-in{opacity:1;transform:none;will-change:auto}
 .mood-card[data-reveal].is-in:hover{transform:translateY(-5px);transition-delay:0s,0s,0s,0s,0s}
 .route-card[data-reveal].is-in:hover{transform:translateY(-4px);transition-delay:0s,0s,0s,0s,0s}
+
+/* skin: raisa-martynova */
+/* RAISA MARTYNOVA — «Ателье красоты»: журнальная вёрстка, сливки и пудра */
+body.site-raisa-martynova{--radius:14px;--accent-deep:#7F3147}
+
+/* шапка и кнопки */
+body.site-raisa-martynova .site-header.is-scrolled{background:rgba(251,243,239,.92);box-shadow:0 1px 0 var(--line-strong)}
+body.site-raisa-martynova .nav a{border-radius:0}
+body.site-raisa-martynova .nav a::after{left:15px;right:15px;bottom:4px;width:auto;height:1px;border-radius:0;background:var(--accent-deep);transform:scaleX(0);transform-origin:left}
+body.site-raisa-martynova .nav a:hover{background:none;color:var(--accent-deep)}
+body.site-raisa-martynova .nav a:hover::after{transform:scaleX(1)}
+body.site-raisa-martynova .btn{border-radius:4px}
+body.site-raisa-martynova .btn-ico{border-radius:50%}
+
+/* герой — фото в тонкой журнальной рамке */
+body.site-raisa-martynova .hero .hv-main,
+body.site-raisa-martynova .hero .hv-sm{border-radius:16px}
+body.site-raisa-martynova .hero--editorial .hv-sm-2{border-radius:50%}
+body.site-raisa-martynova .hero--editorial .hv-main{box-shadow:0 34px 70px -46px rgba(47,27,33,.6)}
+
+/* секции */
+body.site-raisa-martynova .eyebrow{letter-spacing:.26em}
+body.site-raisa-martynova .section-title{letter-spacing:-.015em}
+body.site-raisa-martynova .about .section-lead::first-letter{float:left;font-family:var(--font-display);font-size:3.4em;line-height:.82;padding:6px 10px 0 0;color:var(--accent-deep)}
+
+/* бегущая строка — журнальная лента в линейках */
+body.site-raisa-martynova .marquee{padding:24px 0;border-top:1px solid var(--line-strong);border-bottom:1px solid var(--line-strong)}
+body.site-raisa-martynova .mq-t{font-size:clamp(2.6rem,5.6vw,5rem);letter-spacing:-.015em}
+body.site-raisa-martynova .mq-t--it{font-style:italic;color:var(--accent-deep)}
+body.site-raisa-martynova .mq-t--out{-webkit-text-stroke:1px var(--accent-deep);opacity:.72}
+body.site-raisa-martynova .mq-chip{width:clamp(48px,5.4vw,80px);aspect-ratio:3/4;border-radius:14px;border:3px solid var(--surface);box-shadow:0 12px 24px -16px rgba(47,27,33,.55)}
+body.site-raisa-martynova .mq-star{width:clamp(18px,2.2vw,28px);animation-duration:14s}
+
+/* услуги — «меню салона» */
+body.site-raisa-martynova .services .tabs{gap:2px 26px;border-bottom:1px solid var(--line-strong)}
+body.site-raisa-martynova .tab{padding:8px 2px 12px;border:0;border-radius:0;background:none;font-family:var(--font-display);font-size:clamp(1.02rem,1.35vw,1.25rem);font-weight:500;font-style:italic;letter-spacing:0}
+body.site-raisa-martynova .tab:hover{transform:none;color:var(--accent-deep);border-color:transparent}
+body.site-raisa-martynova .tab.is-active{background:none;color:var(--accent-deep);border-bottom:2px solid var(--accent-deep)}
+body.site-raisa-martynova .price-panel.is-active{display:block;background:var(--surface);border:1px solid var(--line-strong);border-radius:16px;padding:clamp(18px,2.4vw,34px);box-shadow:0 36px 70px -58px rgba(47,27,33,.5)}
+body.site-raisa-martynova .price-row{padding:13px 0;border-bottom:1px dotted var(--line-strong)}
+body.site-raisa-martynova .price-row:hover{padding-left:0;color:var(--accent-deep)}
+body.site-raisa-martynova .pr-lead{border-bottom:1px dotted var(--line-strong)}
+body.site-raisa-martynova .pr-price{font-family:var(--font-display);font-weight:600}
+
+/* калькулятор — тёмная сливовая вставка-«примерочная» */
+body.site-raisa-martynova .calc-section{background:var(--deep);color:#F9EAE7;border-radius:28px;width:min(100% - 32px,1320px);margin-inline:auto;padding:clamp(46px,5.6vw,88px) 0}
+body.site-raisa-martynova .calc-section .section-title{color:#FBF0ED}
+body.site-raisa-martynova .calc-section .eyebrow{color:#F4BFC6}
+body.site-raisa-martynova .calc-section .section-lead{color:rgba(251,240,237,.68)}
+body.site-raisa-martynova .calc-item{background:rgba(255,250,247,.055);border-color:rgba(251,240,237,.14);border-radius:12px;color:#FBF0ED}
+body.site-raisa-martynova .calc-item:hover{border-color:#F4BFC6;transform:translateX(3px)}
+body.site-raisa-martynova .calc-item:has(input:checked){background:rgba(255,250,247,.13);border-color:#F4BFC6;color:#fff}
+body.site-raisa-martynova .ci-box{background:transparent;border-color:rgba(251,240,237,.4);border-radius:50%}
+body.site-raisa-martynova .calc-item input:checked ~ .ci-box{background:#F4BFC6;border-color:#F4BFC6}
+body.site-raisa-martynova .calc-item input:checked ~ .ci-box svg{color:var(--deep)}
+body.site-raisa-martynova .ci-price{color:#F4BFC6}
+body.site-raisa-martynova .calc-card{background:#3E2530;border:1px solid rgba(251,240,237,.16);border-radius:18px;box-shadow:0 40px 80px -50px rgba(0,0,0,.9)}
+
+/* галерея — «контактный лист» в белых паспарту */
+body.site-raisa-martynova #gallery{background:linear-gradient(180deg,transparent,var(--blush) 12%,var(--blush) 88%,transparent)}
+body.site-raisa-martynova .gal{gap:clamp(12px,1.4vw,18px)}
+body.site-raisa-martynova .gal-item{border-radius:6px;background:#fff;padding:7px;border:1px solid var(--line);box-shadow:0 22px 44px -38px rgba(47,27,33,.55)}
+body.site-raisa-martynova .gal-item img{border-radius:3px}
+body.site-raisa-martynova .gal-item::after{inset:7px;border-radius:3px}
+body.site-raisa-martynova .gal-item:hover{transform:translateY(-4px)}
+body.site-raisa-martynova .gal-item{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+
+/* отзывы — карточки-письма */
+body.site-raisa-martynova .review{border-radius:4px;border:1px solid var(--line-strong);border-top:3px solid var(--accent-deep);background:var(--surface);box-shadow:none}
+body.site-raisa-martynova .review:hover{transform:translateY(-4px);box-shadow:0 30px 50px -40px rgba(47,27,33,.45)}
+body.site-raisa-martynova .review p{font-family:var(--font-display);font-size:19px;line-height:1.5;letter-spacing:-.005em}
+body.site-raisa-martynova .rail-btn{border-radius:4px}
+body.site-raisa-martynova .rail-dot{border-radius:2px}
+
+/* FAQ — нумерованная редакционная колонка */
+body.site-raisa-martynova .acc{counter-reset:q;border-top:2px solid var(--ink)}
+body.site-raisa-martynova .acc-item{counter-increment:q;border-bottom:1px solid var(--line-strong)}
+body.site-raisa-martynova .acc-q{justify-content:flex-start;gap:16px}
+body.site-raisa-martynova .acc-q::before{content:counter(q,decimal-leading-zero);flex:none;min-width:24px;font-family:var(--font-display);font-size:14px;font-style:italic;color:var(--accent-deep)}
+body.site-raisa-martynova .acc-q:hover{padding-left:2px}
+body.site-raisa-martynova .acc-ico{margin-left:auto}
+body.site-raisa-martynova .faq-aside-note{border-radius:4px;background:transparent;border:1px solid var(--line-strong);border-left:2px solid var(--accent-deep)}
+
+/* запись — карточка-письмо с офсетной тенью */
+body.site-raisa-martynova .form-card{border-radius:8px;border:1px solid var(--ink);background:var(--surface);box-shadow:10px 10px 0 var(--blush-strong);-webkit-backdrop-filter:none;backdrop-filter:none}
+body.site-raisa-martynova .input{border-radius:4px;background:#fff;border-color:var(--line-strong)}
+body.site-raisa-martynova .chip{border-radius:4px}
+body.site-raisa-martynova .c-row{border-bottom:1px dotted var(--line-strong)}
+
+/* подвал */
+body.site-raisa-martynova .site-footer{border-radius:18px 18px 0 0;background:#2B1720}
+body.site-raisa-martynova .foot-mark{font-family:var(--font-display);font-style:italic;font-weight:500;letter-spacing:-.01em}
+body.site-raisa-martynova .foot-soc a{border-radius:4px}
+
+@media (max-width:640px){
+  body.site-raisa-martynova .calc-section{width:100%;border-radius:0}
+  body.site-raisa-martynova .form-card{box-shadow:6px 6px 0 var(--blush-strong)}
+}
